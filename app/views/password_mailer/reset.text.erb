@@ -1,0 +1,5 @@
+Hi<%= params[:user].email %>,
+someone requested a password reset for your account.
+If this was you, please click the link below to reset your password.
+
+<%= password_reset_edit_url(token: @token) %>
